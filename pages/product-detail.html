@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Product Detail — Ellsiax Technologies (Pvt) Ltd (CHF)</title>
+    <meta
+      name="description"
+      content="View product specifications, SKU, CHF price, stock status, and related items from Ellsiax Technologies (Pvt) Ltd."
+    />
+    <meta property="og:type" content="product" />
+    <meta property="og:title" content="Product Detail — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Food and grocery retail product specifications and ordering in CHF." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <div id="site-header"></div>
+
+    <main class="grow py-4 py-lg-5">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="mb-4">
+          <ol class="breadcrumb mb-0 small">
+            <li class="breadcrumb-item"><a href="/index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="/pages/products.html">Products</a></li>
+            <li class="breadcrumb-item active" aria-current="page" id="pdp-breadcrumb-name">Product</li>
+          </ol>
+        </nav>
+
+        <div id="pdp-feedback" aria-live="polite"></div>
+
+        <!-- Product Detail Main Section -->
+        <div id="pdp-container" class="row g-4 g-lg-5 align-items-start mb-5">
+          <div class="col-12 col-lg-6">
+            <div class="ex-pdp-main-img mb-3">
+              <img
+                id="pdp-main-image"
+                src="/assets/img/product-fallback.svg"
+                alt="Product image"
+                width="1200"
+                height="896"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <div id="pdp-thumbnails" class="d-flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="ex-surface-card ex-pdp-info">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <span class="small text-secondary fw-semibold" id="pdp-category">Category</span>
+                <span id="pdp-stock-badge"></span>
+              </div>
+
+              <h1 class="h2 mb-2" id="pdp-title">Loading product...</h1>
+              <p class="small text-muted ex-tabular mb-3" id="pdp-sku">SKU: —</p>
+
+              <div class="d-flex align-items-baseline gap-2 mb-4">
+                <span class="fs-3 fw-bold ex-tabular" id="pdp-price">CHF —</span>
+                <span class="small text-secondary" id="pdp-unit"></span>
+              </div>
+
+              <p class="text-secondary mb-4" id="pdp-description"></p>
+
+              <form id="pdp-add-form" class="row g-2 align-items-end">
+                <div class="col-4 col-sm-3">
+                  <label for="pdp-quantity" class="form-label small fw-semibold">Quantity</label>
+                  <input
+                    id="pdp-quantity"
+                    type="number"
+                    class="form-control ex-tabular"
+                    min="1"
+                    max="999"
+                    value="1"
+                    required
+                  />
+                </div>
+                <div class="col-8 col-sm-9">
+                  <button type="submit" id="pdp-add-btn" class="btn btn-ex-primary w-100 py-2">
+                    Add to Cart
+                  </button>
+                </div>
+              </form>
+
+              <div class="ex-pdp-benefits" aria-label="Shopping benefits">
+                <span><i class="bi bi-truck" aria-hidden="true"></i> Swiss dispatch</span>
+                <span><i class="bi bi-shield-check" aria-hidden="true"></i> Quality checked</span>
+                <span><i class="bi bi-arrow-repeat" aria-hidden="true"></i> Clear return policy</span>
+                <span><i class="bi bi-currency-exchange" aria-hidden="true"></i> Transparent CHF pricing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related Products -->
+        <section class="pt-4 border-top">
+          <h2 class="h4 mb-4">Related Products</h2>
+          <div id="pdp-related-grid" class="row g-4"></div>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/product-detail.js"></script>
+  </body>
+</html>

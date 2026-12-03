@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Guest Checkout — Ellsiax Technologies (Pvt) Ltd (CHF)</title>
+    <meta
+      name="description"
+      content="Complete your guest food and grocery order in CHF with Ellsiax Technologies (Pvt) Ltd."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Guest Checkout — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Enter delivery details and review your CHF order summary." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <div id="site-header"></div>
+
+    <main class="flex-grow-1 py-4 py-lg-5">
+      <div class="container">
+        <div class="ex-page-intro">
+          <p class="ex-kicker mb-2">Guest checkout · CHF</p>
+          <h1>Delivery &amp; order details</h1>
+          <p>Complete your delivery information and review your order before placing it.</p>
+        </div>
+
+        <div id="checkout-feedback" aria-live="polite"></div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-lg-7">
+            <form id="guest-checkout-form" class="ex-surface-card p-4 needs-validation" novalidate>
+              <h2 class="h5 fw-semibold mb-3">Contact &amp; Delivery Address</h2>
+
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="co-full-name" class="form-label small fw-semibold">Full Name *</label>
+                  <input id="co-full-name" name="fullName" type="text" class="form-control" required minlength="2" />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="co-email" class="form-label small fw-semibold">Email Address *</label>
+                  <input id="co-email" name="email" type="email" class="form-control" required />
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="co-phone" class="form-label small fw-semibold">Phone Number *</label>
+                  <input id="co-phone" name="phone" type="tel" class="form-control" required minlength="7" />
+                  <div class="invalid-feedback">Please enter a valid telephone number.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="co-country" class="form-label small fw-semibold">Country *</label>
+                  <select id="co-country" name="country" class="form-select" required>
+                    <option value="">Select country...</option>
+                    <option value="Switzerland">Switzerland</option>
+                    <option value="Germany">Germany</option>
+                    <option value="France">France</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Austria">Austria</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Other International">Other International</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a delivery country.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="co-postal" class="form-label small fw-semibold">Postal Code *</label>
+                  <input id="co-postal" name="postalCode" type="text" class="form-control" required minlength="3" />
+                  <div class="invalid-feedback">Please enter your postal code.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="co-city" class="form-label small fw-semibold">City *</label>
+                  <input id="co-city" name="city" type="text" class="form-control" required />
+                  <div class="invalid-feedback">Please enter your city.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="co-address" class="form-label small fw-semibold">Street Address *</label>
+                  <input id="co-address" name="address" type="text" class="form-control" required minlength="4" />
+                  <div class="invalid-feedback">Please enter your street address.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="co-notes" class="form-label small fw-semibold">Order Notes (Optional)</label>
+                  <textarea id="co-notes" name="orderNotes" class="form-control" rows="2" placeholder="Delivery instructions or access notes..."></textarea>
+                </div>
+              </div>
+
+              <hr class="my-4" />
+
+              <h2 class="h5 fw-semibold mb-2">Payment Method</h2>
+              <p class="small text-secondary mb-3">
+                All transactions are settled in Swiss Francs (CHF). Card credentials are never stored on our servers.
+              </p>
+
+              <div class="d-flex flex-column gap-2 mb-4">
+                <label class="ex-surface-card p-3 d-flex align-items-center gap-3 mb-0" style="cursor: pointer;">
+                  <input class="form-check-input mt-0" type="radio" name="paymentMethod" value="card_tbd" checked required />
+                  <span>
+                    <strong class="d-block small">Online Card / Swiss Payment Gateway</strong>
+                    <span class="small text-secondary">Redirect securely to the configured CHF payment provider upon order submission.</span>
+                  </span>
+                </label>
+
+                <label class="ex-surface-card p-3 d-flex align-items-center gap-3 mb-0" style="cursor: pointer;">
+                  <input class="form-check-input mt-0" type="radio" name="paymentMethod" value="bank_transfer_tbd" required />
+                  <span>
+                    <strong class="d-block small">Swiss Bank Transfer (QR-IBAN / Proforma)</strong>
+                    <span class="small text-secondary">Receive your Swiss QR-IBAN transfer details and reference number immediately after confirmation.</span>
+                  </span>
+                </label>
+              </div>
+
+              <button type="submit" id="co-submit-btn" class="btn btn-ex-primary w-100 py-2">
+                Place Order
+              </button>
+            </form>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <aside class="ex-surface-card ex-order-summary p-4" aria-label="Order summary">
+              <h2 class="h5 fw-semibold mb-3">Order Summary</h2>
+              <div id="co-summary-items" class="mb-3"></div>
+              <div class="d-flex justify-content-between small mb-2">
+                <span class="text-secondary">Subtotal</span>
+                <span class="ex-tabular fw-semibold" id="co-subtotal">CHF 0.00</span>
+              </div>
+              <div class="d-flex justify-content-between small mb-3 pb-3 border-bottom">
+                <span class="text-secondary">Shipping</span>
+                <span class="ex-tabular fw-semibold" id="co-shipping">CHF 0.00</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-baseline">
+                <span class="fw-semibold">Total</span>
+                <span class="fs-4 fw-bold ex-tabular" id="co-total">CHF 0.00</span>
+              </div>
+              <div class="ex-secure-note">
+                <i class="bi bi-shield-lock" aria-hidden="true"></i>
+                <span>Your details are protected. Card credentials are never stored on our servers.</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/checkout.js"></script>
+  </body>
+</html>

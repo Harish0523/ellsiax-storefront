@@ -1,0 +1,3 @@
+<h3>New Enquiry Alert (<?= e($enquiryType ?? '') ?>)</h3>
+<p>From: <?= e($contactName ?? '') ?> (<?= e($email ?? '') ?>)</p>
+<p><?= e($message ?? '') ?></p>

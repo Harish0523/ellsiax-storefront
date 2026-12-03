@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Cart — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="Review your business order cart and server-calculated CHF pricing." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Cart — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="B2B shopping cart in CHF." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="p-3 p-lg-4 flex-grow-1">
+          <div id="bcart-feedback" aria-live="polite"></div>
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-lg-8">
+              <div id="bcart-items-host"></div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <aside class="ex-surface-card p-4" aria-label="Business cart summary">
+                <h2 class="h5 fw-semibold mb-3">Order Summary</h2>
+                <div class="d-flex justify-content-between small mb-2">
+                  <span class="text-secondary">Subtotal</span>
+                  <span class="ex-tabular fw-semibold" id="bcart-subtotal">CHF 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between small mb-3 pb-3 border-bottom">
+                  <span class="text-secondary">Logistics / Delivery</span>
+                  <span class="ex-tabular fw-semibold" id="bcart-shipping">CHF 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-baseline mb-4">
+                  <span class="fw-semibold">Total</span>
+                  <span class="fs-4 fw-bold ex-tabular" id="bcart-total">CHF 0.00</span>
+                </div>
+                <div class="d-grid gap-2">
+                  <a href="/business/checkout.html" id="bcart-checkout-btn" class="btn btn-ex-primary">Proceed to Business Checkout</a>
+                  <a href="/business/catalogue.html" class="btn btn-ex-outline">Continue Browsing</a>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-cart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Overview — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="Business customer dashboard overview, account verification status, and recent orders in CHF." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Overview — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="B2B customer portal overview." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+
+        <main id="overview-main" class="ex-dashboard-content p-3 p-lg-4 flex-grow-1" aria-labelledby="overview-page-title" aria-busy="true">
+          <div id="overview-status-banner" class="mb-4"></div>
+          <div id="overview-feedback" aria-live="polite"></div>
+
+          <section class="ex-overview-hero mb-4" aria-labelledby="overview-page-title">
+            <div class="ex-overview-hero-copy">
+              <p class="ex-overview-eyebrow">Business account overview</p>
+              <h2 id="overview-page-title">Welcome back</h2>
+              <p class="ex-overview-welcome">Here is your latest account activity and trade ordering at a glance.</p>
+              <p class="ex-overview-account mb-0">
+                Account: <strong id="overview-business-name">Loading account...</strong>
+              </p>
+            </div>
+            <div class="ex-overview-hero-actions">
+              <a href="/business/catalogue.html" class="btn ex-overview-primary-link">
+                <i class="bi bi-basket2 me-2" aria-hidden="true"></i>Browse Catalogue
+              </a>
+              <a href="/business/assigned-prices.html" class="btn ex-overview-secondary-link">
+                View Assigned Prices<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+            </div>
+          </section>
+
+          <section class="row g-3 mb-4" aria-label="Account summary">
+            <div class="col-12 col-sm-6 col-xl-4">
+              <article class="ex-surface-card ex-overview-metric h-100">
+                <div class="ex-overview-metric-top">
+                  <span class="ex-overview-metric-label">Account status</span>
+                  <span class="ex-overview-metric-icon ex-overview-icon-status"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+                </div>
+                <div class="ex-overview-metric-value">
+                  <span id="metric-account-status" class="ex-overview-status ex-overview-status-neutral">Loading</span>
+                </div>
+                <p class="ex-overview-metric-note mb-0">Your business account verification</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-4">
+              <article class="ex-surface-card ex-overview-metric h-100">
+                <div class="ex-overview-metric-top">
+                  <span class="ex-overview-metric-label">Assigned price SKUs</span>
+                  <span class="ex-overview-metric-icon"><i class="bi bi-tags" aria-hidden="true"></i></span>
+                </div>
+                <div class="ex-overview-metric-value ex-tabular" id="metric-assigned-skus">—</div>
+                <p class="ex-overview-metric-note mb-0">Products with your account pricing</p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-4">
+              <article class="ex-surface-card ex-overview-metric h-100">
+                <div class="ex-overview-metric-top">
+                  <span class="ex-overview-metric-label">Active orders</span>
+                  <span class="ex-overview-metric-icon"><i class="bi bi-truck" aria-hidden="true"></i></span>
+                </div>
+                <div class="ex-overview-metric-value ex-tabular" id="metric-active-orders">—</div>
+                <p class="ex-overview-metric-note mb-0">Orders currently in progress</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="ex-surface-card ex-overview-orders" aria-labelledby="overview-orders-title">
+            <div class="ex-overview-orders-heading">
+              <div>
+                <h3 id="overview-orders-title">Recent orders</h3>
+                <p class="mb-0">Track the latest purchases from your business account.</p>
+              </div>
+              <a href="/business/orders.html" class="btn btn-ex-outline btn-sm ex-overview-view-all">
+                All orders<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="table-responsive">
+              <table class="table ex-dashboard-table mb-0">
+                <thead class="ex-overview-table-head">
+                  <tr>
+                    <th>Order Ref</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th class="text-end">Items</th>
+                    <th class="text-end">Total (CHF)</th>
+                    <th class="text-end">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="overview-orders-body"></tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-overview.js"></script>
+  </body>
+</html>

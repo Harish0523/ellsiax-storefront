@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Profile — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="View and update your registered commercial buyer profile." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Profile — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Manage registered business company and contact details." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="p-3 p-lg-4 flex-grow-1" style="max-width: 920px;">
+          <div id="profile-feedback" aria-live="polite"></div>
+          <form id="business-profile-form" class="ex-surface-card p-4 needs-validation" novalidate>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="h5 mb-0">Registered Business Details</h2>
+              <span class="small text-secondary" id="prof-status-label">Status: —</span>
+            </div>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label for="prof-business-name" class="form-label small fw-semibold">Business Name</label>
+                <input id="prof-business-name" name="businessName" type="text" class="form-control" required />
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="prof-reg-number" class="form-label small fw-semibold">Registration Number</label>
+                <input id="prof-reg-number" name="registrationNumber" type="text" class="form-control" readonly />
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="prof-contact-person" class="form-label small fw-semibold">Contact Person</label>
+                <input id="prof-contact-person" name="contactPerson" type="text" class="form-control" required />
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="prof-business-type" class="form-label small fw-semibold">Business Type</label>
+                <input id="prof-business-type" name="businessType" type="text" class="form-control" readonly />
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="prof-email" class="form-label small fw-semibold">Email</label>
+                <input id="prof-email" name="email" type="email" class="form-control" readonly />
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="prof-phone" class="form-label small fw-semibold">Phone</label>
+                <input id="prof-phone" name="phone" type="tel" class="form-control" required />
+              </div>
+              <div class="col-12 col-md-4">
+                <label for="prof-country" class="form-label small fw-semibold">Country</label>
+                <input id="prof-country" name="country" type="text" class="form-control" required />
+              </div>
+              <div class="col-12 col-md-4">
+                <label for="prof-city" class="form-label small fw-semibold">City</label>
+                <input id="prof-city" name="city" type="text" class="form-control" required />
+              </div>
+              <div class="col-12 col-md-4">
+                <label for="prof-postal" class="form-label small fw-semibold">Postal Code</label>
+                <input id="prof-postal" name="postalCode" type="text" class="form-control" required />
+              </div>
+              <div class="col-12">
+                <label for="prof-address" class="form-label small fw-semibold">Street Address</label>
+                <input id="prof-address" name="address" type="text" class="form-control" required />
+              </div>
+            </div>
+            <div class="mt-4">
+              <button type="submit" id="prof-save-btn" class="btn btn-ex-primary px-4">Save Changes</button>
+            </div>
+          </form>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-profile.js"></script>
+  </body>
+</html>

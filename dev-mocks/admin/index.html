@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operations Console — Ellsiax Technologies (Pvt) Ltd</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css">
+    <link rel="stylesheet" href="/admin/assets/admin.css">
+  </head>
+  <body>
+    <div class="ad-shell">
+      <aside class="ad-sidebar p-3 flex-column">
+        <div class="mb-4 px-2 pt-1">
+          <div class="ad-brand-title fs-6">ELLSIAX ADMIN</div>
+          <div class="ad-brand-sub">Swiss Trade &amp; CHF Operations</div>
+        </div>
+        <nav class="nav flex-column gap-1 flex-grow-1" id="desktopAdminNav">
+          <button type="button" class="ad-nav-link active" data-section="dashboard"><i class="bi bi-speedometer2"></i><span>Dashboard</span></button>
+          <button type="button" class="ad-nav-link" data-section="categories"><i class="bi bi-folder2"></i><span>Categories</span></button>
+          <button type="button" class="ad-nav-link" data-section="products"><i class="bi bi-box-seam"></i><span>Products</span></button>
+          <button type="button" class="ad-nav-link" data-section="pricing"><i class="bi bi-currency-exchange"></i><span>Daily Pricing</span></button>
+          <button type="button" class="ad-nav-link" data-section="stock"><i class="bi bi-layers"></i><span>Stock &amp; Alerts</span></button>
+          <button type="button" class="ad-nav-link" data-section="orders"><i class="bi bi-receipt"></i><span>Orders</span></button>
+          <button type="button" class="ad-nav-link" data-section="business"><i class="bi bi-building"></i><span>Business Customers</span></button>
+          <button type="button" class="ad-nav-link" data-section="enquiries"><i class="bi bi-envelope"></i><span>Enquiries</span></button>
+          <button type="button" class="ad-nav-link" data-section="content"><i class="bi bi-layout-text-window"></i><span>Content &amp; Banners</span></button>
+          <button type="button" class="ad-nav-link" data-section="settings"><i class="bi bi-gear"></i><span>Settings &amp; Roles</span></button>
+        </nav>
+        <div class="pt-3 mt-4 border-top border-secondary border-opacity-25 d-grid gap-2">
+          <a href="/index.html" class="btn btn-outline-light btn-sm">Public Storefront</a>
+          <a href="/dev-mocks/admin/login.html" class="btn btn-outline-secondary btn-sm text-light border-secondary">Sign Out</a>
+        </div>
+      </aside>
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="adminMobileNav">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Ellsiax Admin</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body p-3" style="background-color: var(--ad-rail);">
+          <nav class="nav flex-column gap-1" id="mobileAdminNav">
+            <button type="button" class="ad-nav-link active" data-section="dashboard"><i class="bi bi-speedometer2"></i><span>Dashboard</span></button>
+            <button type="button" class="ad-nav-link" data-section="categories"><i class="bi bi-folder2"></i><span>Categories</span></button>
+            <button type="button" class="ad-nav-link" data-section="products"><i class="bi bi-box-seam"></i><span>Products</span></button>
+            <button type="button" class="ad-nav-link" data-section="pricing"><i class="bi bi-currency-exchange"></i><span>Daily Pricing</span></button>
+            <button type="button" class="ad-nav-link" data-section="stock"><i class="bi bi-layers"></i><span>Stock &amp; Alerts</span></button>
+            <button type="button" class="ad-nav-link" data-section="orders"><i class="bi bi-receipt"></i><span>Orders</span></button>
+            <button type="button" class="ad-nav-link" data-section="business"><i class="bi bi-building"></i><span>Business Customers</span></button>
+            <button type="button" class="ad-nav-link" data-section="enquiries"><i class="bi bi-envelope"></i><span>Enquiries</span></button>
+            <button type="button" class="ad-nav-link" data-section="content"><i class="bi bi-layout-text-window"></i><span>Content &amp; Banners</span></button>
+            <button type="button" class="ad-nav-link" data-section="settings"><i class="bi bi-gear"></i><span>Settings &amp; Roles</span></button>
+          </nav>
+        </div>
+      </div>
+
+      <div class="ad-main">
+        <header class="ad-topbar px-3 px-lg-4 d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-2">
+            <button class="btn btn-outline-secondary btn-sm d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#adminMobileNav">
+              <i class="bi bi-list"></i>
+            </button>
+            <h1 class="h5 mb-0 fw-semibold" id="adminPageTitle">Dashboard Overview</h1>
+          </div>
+          <div class="d-flex align-items-center gap-3 small">
+            <span class="text-secondary d-none d-sm-inline">Lukas Meier · Super Admin</span>
+            <a href="/index.html" class="btn btn-outline-secondary btn-sm">Storefront</a>
+          </div>
+        </header>
+
+        <main class="p-3 p-lg-4 flex-grow-1" id="adminPreviewRoot"></main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script src="/dev-mocks/admin/admin-preview.js"></script>
+  </body>
+</html>

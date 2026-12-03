@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business &amp; Wholesale Enquiry — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta
+      name="description"
+      content="Submit a wholesale or import/export product enquiry to Ellsiax Technologies (Pvt) Ltd."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business &amp; Wholesale Enquiry — Ellsiax Technologies (Pvt) Ltd" />
+    <meta
+      property="og:description"
+      content="Request commercial trade supply information for Switzerland and international markets."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <div id="site-header"></div>
+
+    <main class="flex-grow-1 py-4 py-lg-5">
+      <div class="container" style="max-width: 860px;">
+        <div class="ex-page-intro">
+          <p class="ex-kicker mb-2">Wholesale &amp; commercial trade</p>
+          <h1>Let’s talk supply.</h1>
+          <p>
+            Tell us what your business needs. For ongoing ordering and assigned pricing,
+            <a href="/pages/business-register.html">register for a business portal account</a>.
+          </p>
+        </div>
+
+        <div id="enquiry-feedback" aria-live="polite"></div>
+
+        <form id="business-enquiry-form" class="ex-surface-card p-4 p-lg-5 needs-validation" novalidate>
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label for="enq-business-name" class="form-label small fw-semibold">Business Name *</label>
+              <input id="enq-business-name" name="businessName" type="text" class="form-control" required minlength="2" />
+              <div class="invalid-feedback">Please enter your business name.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="enq-contact-person" class="form-label small fw-semibold">Contact Person *</label>
+              <input id="enq-contact-person" name="contactPerson" type="text" class="form-control" required minlength="2" />
+              <div class="invalid-feedback">Please enter a contact person name.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="enq-email" class="form-label small fw-semibold">Business Email *</label>
+              <input id="enq-email" name="email" type="email" class="form-control" required />
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="enq-telephone" class="form-label small fw-semibold">Telephone *</label>
+              <input id="enq-telephone" name="telephone" type="tel" class="form-control" required minlength="7" />
+              <div class="invalid-feedback">Please enter a valid telephone number.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="enq-country" class="form-label small fw-semibold">Country *</label>
+              <input id="enq-country" name="country" type="text" class="form-control" placeholder="e.g. Switzerland" required />
+              <div class="invalid-feedback">Please enter your country.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="enq-quantity" class="form-label small fw-semibold">Estimated Quantity *</label>
+              <input
+                id="enq-quantity"
+                name="estimatedQuantity"
+                type="text"
+                class="form-control"
+                placeholder="e.g. 50 cases / monthly"
+                required
+              />
+              <div class="invalid-feedback">Please provide an estimated order quantity.</div>
+            </div>
+
+            <div class="col-12">
+              <label for="enq-products" class="form-label small fw-semibold">Required Products *</label>
+              <textarea
+                id="enq-products"
+                name="requiredProducts"
+                class="form-control"
+                rows="3"
+                placeholder="List product categories, SKUs, or specifications..."
+                required
+                minlength="4"
+              ></textarea>
+              <div class="invalid-feedback">Please specify the required products.</div>
+            </div>
+
+            <div class="col-12">
+              <label for="enq-message" class="form-label small fw-semibold">Message *</label>
+              <textarea
+                id="enq-message"
+                name="message"
+                class="form-control"
+                rows="4"
+                placeholder="Delivery timeline, packaging preferences, or additional questions..."
+                required
+                minlength="10"
+              ></textarea>
+              <div class="invalid-feedback">Please include a message (at least 10 characters).</div>
+            </div>
+          </div>
+
+          <div class="mt-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <span class="small text-secondary">Fields marked with * are required.</span>
+            <button type="submit" id="enq-submit-btn" class="btn btn-ex-primary px-4 py-2">
+              Submit Enquiry
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-enquiry.js"></script>
+  </body>
+</html>

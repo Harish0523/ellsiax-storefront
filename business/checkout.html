@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Checkout — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="Submit a commercial order using your authenticated business account in CHF." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Checkout — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="B2B order checkout in CHF." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="p-3 p-lg-4 flex-grow-1">
+          <div id="bco-feedback" aria-live="polite"></div>
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-lg-7">
+              <form id="business-checkout-form" class="ex-surface-card p-4 needs-validation" novalidate>
+                <h2 class="h5 fw-semibold mb-3">Delivery &amp; Purchase Reference</h2>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label for="bco-po" class="form-label small fw-semibold">Purchase Order (PO) Reference (Optional)</label>
+                    <input id="bco-po" name="poNumber" type="text" class="form-control" placeholder="e.g. PO-2026-884" />
+                  </div>
+                  <div class="col-12">
+                    <label for="bco-address" class="form-label small fw-semibold">Delivery Address *</label>
+                    <input id="bco-address" name="deliveryAddress" type="text" class="form-control" required />
+                    <div class="invalid-feedback">Please confirm your delivery address.</div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="bco-city" class="form-label small fw-semibold">City *</label>
+                    <input id="bco-city" name="city" type="text" class="form-control" required />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="bco-postal" class="form-label small fw-semibold">Postal Code *</label>
+                    <input id="bco-postal" name="postalCode" type="text" class="form-control" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="bco-notes" class="form-label small fw-semibold">Receiving / Dock Notes</label>
+                    <textarea id="bco-notes" name="orderNotes" class="form-control" rows="2"></textarea>
+                  </div>
+                </div>
+                <hr class="my-4" />
+                <h3 class="h6 fw-semibold mb-2">Settlement Method (Provider / Terms TBD)</h3>
+                <div class="d-flex flex-column gap-2 mb-4">
+                  <label class="ex-surface-card p-3 d-flex align-items-center gap-3 mb-0">
+                    <input class="form-check-input mt-0" type="radio" name="paymentMethod" value="invoice_tbd" checked />
+                    <span class="small">Commercial Invoice (Terms subject to account approval)</span>
+                  </label>
+                  <label class="ex-surface-card p-3 d-flex align-items-center gap-3 mb-0">
+                    <input class="form-check-input mt-0" type="radio" name="paymentMethod" value="online_tbd" />
+                    <span class="small">Online Payment Gateway (Provider TBD)</span>
+                  </label>
+                </div>
+                <button type="submit" id="bco-submit-btn" class="btn btn-ex-primary w-100 py-2">Submit Business Order</button>
+              </form>
+            </div>
+
+            <div class="col-12 col-lg-5">
+              <aside class="ex-surface-card p-4">
+                <h2 class="h5 fw-semibold mb-3">Order Summary</h2>
+                <div id="bco-summary-items" class="mb-3"></div>
+                <div class="d-flex justify-content-between small mb-2">
+                  <span class="text-secondary">Subtotal</span>
+                  <span class="ex-tabular fw-semibold" id="bco-subtotal">CHF 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between small mb-3 pb-3 border-bottom">
+                  <span class="text-secondary">Logistics</span>
+                  <span class="ex-tabular fw-semibold" id="bco-shipping">CHF 0.00</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-baseline">
+                  <span class="fw-semibold">Total</span>
+                  <span class="fs-4 fw-bold ex-tabular" id="bco-total">CHF 0.00</span>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-checkout.js"></script>
+  </body>
+</html>

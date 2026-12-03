@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Assigned Prices — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="View your account-specific assigned CHF price schedule." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Assigned Prices — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Customer-specific assigned prices in CHF." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="ex-dashboard-content p-3 p-lg-4 flex-grow-1">
+          <section class="ex-assigned-page-header">
+            <div>
+              <p class="ex-kicker mb-2">Business pricing</p>
+              <h2>Assigned prices</h2>
+              <p class="mb-0">Your account-specific prices, shown clearly in CHF.</p>
+            </div>
+            <div class="ex-assigned-page-actions">
+              <span class="ex-pricing-currency"><i class="bi bi-currency-exchange" aria-hidden="true"></i> CHF pricing</span>
+              <a href="/business/catalogue.html" class="btn btn-ex-primary">
+                <i class="bi bi-grid me-2" aria-hidden="true"></i>Browse catalogue
+              </a>
+            </div>
+          </section>
+
+          <div id="ap-feedback" aria-live="polite"></div>
+
+          <section class="ex-surface-card ex-assigned-price-panel" aria-labelledby="assigned-prices-heading">
+            <div class="ex-assigned-price-panel-heading">
+              <div>
+                <h3 id="assigned-prices-heading">Your price list</h3>
+                <p class="mb-0">Products and minimum order quantities assigned to your account.</p>
+              </div>
+              <span id="assigned-prices-count" class="ex-assigned-price-count" aria-live="polite">Loading prices...</span>
+            </div>
+
+            <div id="assigned-prices-table" class="table-responsive" aria-busy="true">
+              <table class="table ex-dashboard-table ex-assigned-price-table mb-0">
+                <thead>
+                  <tr>
+                    <th>SKU</th>
+                    <th>Product</th>
+                    <th>Unit</th>
+                    <th>Stock</th>
+                    <th class="text-end">Min Qty</th>
+                    <th class="text-end">Assigned Price (CHF)</th>
+                    <th class="text-end">Order</th>
+                  </tr>
+                </thead>
+                <tbody id="assigned-prices-body"></tbody>
+              </table>
+            </div>
+
+            <div id="assigned-prices-empty" class="ex-assigned-prices-empty" hidden>
+              <span class="ex-assigned-empty-icon"><i class="bi bi-tags" aria-hidden="true"></i></span>
+              <h4>No assigned prices yet</h4>
+              <p>Your account-specific prices will appear here once they are assigned.</p>
+              <a href="/business/catalogue.html" class="btn btn-ex-outline btn-sm">
+                Browse product catalogue<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-assigned-prices.js"></script>
+  </body>
+</html>

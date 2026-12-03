@@ -1,0 +1,45 @@
+{
+  "pageTitle": "Import & Export Services — Ellsiax Technologies (Pvt) Ltd",
+  "hero": {
+    "kicker": "Switzerland & International Trade",
+    "heading": "Import & Export Food Logistics",
+    "summary": "Ellsiax Technologies (Pvt) Ltd coordinates inbound food imports into Switzerland and consolidated grocery exports to EU and international partners with strict FSVO food safety compliance.",
+    "imageUrl": "/assets/img/import-export-logistics.jpg",
+    "imageAlt": "Temperature-controlled food and grocery export pallets inside an inspection warehouse"
+  },
+  "pillars": [
+    {
+      "title": "01. Import Coordination",
+      "description": "End-to-end Swiss customs clearance via Basel Rhine Port, Zurich Airport cargo terminals, and road freight hubs, including phytosanitary certificates and HS tariff classification."
+    },
+    {
+      "title": "02. Export Consolidation",
+      "description": "Mixed-pallet and container consolidation for dry staples, olive oils, spices, and ambient beverages with export-grade moisture-barrier wrapping and bill-of-lading prep."
+    },
+    {
+      "title": "03. Quality & Traceability",
+      "description": "Lot-level GS1 batch tracking, remaining shelf-life verification upon intake, and temperature-logged ambient and cold storage inside our Zurich distribution facility."
+    }
+  ],
+  "corridors": [
+    {
+      "region": "Switzerland Domestic & Alpine Distribution",
+      "notes": "24–48 hour pallet and parcel dispatch across Zurich, Basel, Geneva, Bern, Ticino, and all 26 cantons."
+    },
+    {
+      "region": "European Union & EEA Corridors",
+      "notes": "Weekly scheduled cross-border food logistics connecting northern Italy, Germany, France, and the Netherlands."
+    },
+    {
+      "region": "International Trade Partners",
+      "notes": "Air and sea container freight lanes serving licensed wholesale importers and specialty retail groups across APAC."
+    }
+  ],
+  "complianceNote": "All imported and exported food consignments follow Swiss Federal Food Safety and Veterinary Office (FSVO) foodstuff ordinance standards, EU allergen labeling requirements, and ISO-aligned storage hygiene.",
+  "cta": {
+    "heading": "Plan an Import or Export Shipment",
+    "description": "Share your target SKUs, packaging specs, and destination port or canton to receive a formal trade schedule and CHF quotation.",
+    "buttonLabel": "Submit Business Enquiry",
+    "buttonHref": "/pages/business-enquiry.html"
+  }
+}

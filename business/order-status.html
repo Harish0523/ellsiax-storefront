@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Order Status — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="Track individual business order fulfillment stages and CHF line items." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Order Status — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Business order status timeline." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="p-3 p-lg-4 grow">
+          <div id="os-feedback" aria-live="polite"></div>
+
+          <form id="os-lookup-form" class="ex-surface-card p-3 mb-4" style="max-width: 520px;">
+            <label for="os-order-input" class="form-label small fw-semibold">Look Up Order Reference</label>
+            <div class="input-group">
+              <input id="os-order-input" type="text" class="form-control ex-tabular" placeholder="e.g. EX-20261203-A1B2C3" required />
+              <button type="submit" class="btn btn-ex-primary">Check Status</button>
+            </div>
+          </form>
+
+          <div id="os-detail-host"></div>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-order-status.js"></script>
+  </body>
+</html>

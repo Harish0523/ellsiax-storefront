@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Wholesale Products — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="Browse wholesale case packs and account-specific CHF pricing inside your authenticated business dashboard." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wholesale Products — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Authenticated B2B wholesale assortment in CHF." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="p-3 p-lg-4 flex-grow-1">
+          <p class="small text-secondary mb-3">
+            Wholesale case pricing shown here is exclusively returned by the API for your logged-in business account.
+          </p>
+          <div id="ws-feedback" aria-live="polite"></div>
+          <div id="wholesale-grid" class="row g-4"></div>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-wholesale.js"></script>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Contact Us — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta
+      name="description"
+      content="Contact Ellsiax Technologies (Pvt) Ltd for retail orders, import/export questions, or Swiss business account support."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact Us — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Reach our Swiss and international trade support desk." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <div id="site-header"></div>
+
+    <main class="flex-grow-1 py-4 py-lg-5">
+      <div class="container">
+        <div class="ex-page-intro">
+          <p class="ex-kicker mb-2">Get in touch</p>
+          <h1>Contact our Zurich team</h1>
+          <p>Retail order support, wholesale enquiries, and international trade assistance—all from one dedicated desk.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-lg-5">
+            <div class="ex-surface-card p-4">
+              <h2 class="h5 fw-semibold mb-3">Zurich Operations &amp; Trade Desk</h2>
+              <p class="small text-secondary mb-3">Available Monday to Friday, 08:00–18:00 CET for Swiss retail order inquiries, trade onboarding, and customs documentation support.</p>
+              <dl class="mb-0 small">
+                <dt class="text-dark">Company</dt>
+                <dd class="text-secondary mb-3">Ellsiax Technologies (Pvt) Ltd</dd>
+                <dt class="text-dark">Address</dt>
+                <dd class="text-secondary mb-3">Hardturmstrasse 161, 8005 Zurich, Switzerland</dd>
+                <dt class="text-dark">Email</dt>
+                <dd class="text-secondary mb-3">trade@ellsiax-provisions.ch</dd>
+                <dt class="text-dark">Telephone</dt>
+                <dd class="text-secondary mb-0 ex-tabular">+41 44 580 42 10</dd>
+              </dl>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div id="contact-feedback" aria-live="polite"></div>
+
+            <form id="contact-form" class="ex-surface-card p-4 needs-validation" novalidate>
+              <h2 class="h5 fw-semibold mb-3">Send a Message</h2>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="cnt-name" class="form-label small fw-semibold">Full Name *</label>
+                  <input id="cnt-name" name="name" type="text" class="form-control" required minlength="2" />
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="cnt-email" class="form-label small fw-semibold">Email Address *</label>
+                  <input id="cnt-email" name="email" type="email" class="form-control" required />
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="cnt-phone" class="form-label small fw-semibold">Phone (Optional)</label>
+                  <input id="cnt-phone" name="phone" type="tel" class="form-control" />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="cnt-subject" class="form-label small fw-semibold">Subject *</label>
+                  <input id="cnt-subject" name="subject" type="text" class="form-control" required minlength="3" />
+                  <div class="invalid-feedback">Please enter a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label for="cnt-message" class="form-label small fw-semibold">Message *</label>
+                  <textarea id="cnt-message" name="message" class="form-control" rows="4" required minlength="10"></textarea>
+                  <div class="invalid-feedback">Please enter a message (at least 10 characters).</div>
+                </div>
+              </div>
+              <div class="mt-4">
+                <button type="submit" id="cnt-submit-btn" class="btn btn-ex-primary px-4 py-2">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/contact.js"></script>
+  </body>
+</html>

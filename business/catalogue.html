@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Product Catalogue — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta name="description" content="Browse account-specific product pricing in CHF for your business customer account." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Product Catalogue — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Authenticated B2B product catalogue in CHF." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="ex-dashboard-shell">
+      <aside id="business-sidebar" class="ex-dashboard-sidebar"></aside>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="businessMobileDrawer" aria-label="Dashboard navigation">
+        <div class="offcanvas-header border-bottom">
+          <span class="fw-bold">Business Menu</span>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-0" id="business-mobile-sidebar"></div>
+      </div>
+
+      <div class="ex-dashboard-main">
+        <div id="business-topbar"></div>
+        <main class="p-3 p-lg-4 flex-grow-1">
+          <div id="cat-feedback" aria-live="polite"></div>
+
+          <form id="cat-filter-form" class="ex-surface-card p-3 mb-4">
+            <div class="row g-2 align-items-end">
+              <div class="col-12 col-md-6">
+                <label for="cat-search" class="form-label small fw-semibold">Search Catalogue</label>
+                <input id="cat-search" type="search" class="form-control" placeholder="Product name or SKU..." />
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="form-check mb-2">
+                  <input id="cat-in-stock" class="form-check-input" type="checkbox" />
+                  <label class="form-check-label small" for="cat-in-stock">In Stock Only</label>
+                </div>
+              </div>
+              <div class="col-6 col-md-2">
+                <button type="submit" class="btn btn-ex-primary btn-sm w-100">Filter</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="business-catalogue-grid" class="row g-4"></div>
+        </main>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/business-catalogue.js"></script>
+  </body>
+</html>

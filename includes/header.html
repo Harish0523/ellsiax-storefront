@@ -1,0 +1,103 @@
+<header class="ex-site-header">
+  <div class="ex-announcement">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <span><i class="bi bi-patch-check" aria-hidden="true"></i> Swiss quality. Global sourcing.</span>
+      <span class="d-none d-md-inline">Free delivery over CHF 150 <span class="ex-announcement-dot">·</span> All prices in CHF</span>
+    </div>
+  </div>
+  <nav class="navbar navbar-expand-xl ex-main-navbar" aria-label="Primary navigation">
+    <div class="container ex-navbar-content">
+      <div class="ex-navbar-top">
+        <a class="navbar-brand ex-navbar-brand d-flex align-items-center me-3" href="/index.html">
+          <img src="/assets/img/logo-placeholder.svg" alt="Ellsiax Technologies (Pvt) Ltd — Food &amp; Grocery Import and Export" width="200" height="36" />
+        </a>
+
+        <div class="d-flex align-items-center gap-2 ex-header-actions">
+          <form id="exHeaderSearchForm" class="d-none d-md-flex ex-header-search" role="search">
+            <label for="exHeaderSearchInput" class="visually-hidden">Search products</label>
+            <div class="input-group input-group-sm">
+              <input
+                id="exHeaderSearchInput"
+                class="form-control"
+                type="search"
+                placeholder="Search products..."
+                aria-label="Search products"
+              />
+              <button class="btn btn-ex-outline" type="submit" aria-label="Submit search">
+                <i class="bi bi-search" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+
+          <a
+            href="/pages/cart.html"
+            class="btn btn-ex-outline btn-sm ex-cart-btn"
+            aria-label="Shopping cart"
+          >
+            <i class="bi bi-bag" aria-hidden="true"></i>
+            <span class="d-none d-sm-inline">Cart</span>
+            <span class="ex-cart-count" data-cart-count>0</span>
+          </a>
+
+          <div class="d-none d-lg-flex align-items-center gap-2 ms-1">
+            <a href="/pages/business-login.html" class="btn btn-sm btn-link text-decoration-none text-dark fw-semibold px-2">Login</a>
+            <a href="/pages/business-register.html" class="btn btn-sm btn-ex-primary ex-account-btn px-3 text-nowrap">Register Business</a>
+          </div>
+
+          <button
+            class="navbar-toggler ms-1"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#exPrimaryNavbar"
+            aria-controls="exPrimaryNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <form class="ex-mobile-search d-flex d-md-none" role="search" action="/pages/products.html" method="get">
+        <label for="exMobileSearchInput" class="visually-hidden">Search products</label>
+        <div class="input-group">
+          <input id="exMobileSearchInput" name="search" class="form-control" type="search" placeholder="Search products..." />
+          <button class="btn" type="submit" aria-label="Search products">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </button>
+        </div>
+      </form>
+
+      <div class="collapse navbar-collapse ex-main-menu" id="exPrimaryNavbar">
+        <ul class="navbar-nav mb-2 mb-xl-0 align-items-xl-center ex-main-nav">
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="home" href="/index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="about" href="/pages/about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="products" href="/pages/products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="categories" href="/pages/products.html#categories">Categories</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="import-export" href="/pages/import-export.html">Import &amp; Export</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="wholesale" href="/pages/business-enquiry.html">Wholesale</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ex-nav-link" data-nav-key="contact" href="/pages/contact.html">Contact Us</a>
+          </li>
+        </ul>
+
+        <div class="d-flex d-lg-none gap-2 pt-2 pb-1 border-top">
+          <a href="/pages/business-login.html" class="btn btn-ex-outline btn-sm flex-fill">Business Login</a>
+          <a href="/pages/business-register.html" class="btn btn-ex-primary btn-sm flex-fill">Register Business</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

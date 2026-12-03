@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Registration — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta
+      name="description"
+      content="Register a commercial business customer account with Ellsiax Technologies (Pvt) Ltd for wholesale and assigned-price ordering in CHF."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Registration — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Apply for a verified B2B food and grocery buyer account." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100" data-auth-mode="register">
+    <div id="site-header"></div>
+
+    <main class="flex-grow-1 py-4 py-lg-5 ex-auth-main">
+      <div class="container" style="max-width: 960px;">
+        <div class="ex-page-intro">
+          <p class="ex-kicker mb-2">Business customer portal</p>
+          <h1>Open a trade account</h1>
+          <p>
+            Register for assigned CHF pricing, wholesale ordering, and a dedicated business workspace.
+            Already registered? <a href="/pages/business-login.html">Log in to your dashboard</a>.
+          </p>
+        </div>
+
+        <div id="auth-feedback" aria-live="polite"></div>
+
+        <form
+          id="business-register-form"
+          class="ex-surface-card p-4 p-lg-5 needs-validation"
+          enctype="multipart/form-data"
+          novalidate
+        >
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label for="reg-business-name" class="form-label small fw-semibold">Business Name *</label>
+              <input id="reg-business-name" name="businessName" type="text" class="form-control" required minlength="2" />
+              <div class="invalid-feedback">Please enter your registered business name.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-number" class="form-label small fw-semibold">Registration / UID Number *</label>
+              <input id="reg-number" name="registrationNumber" type="text" class="form-control" placeholder="e.g. CHE-000.000.000" required />
+              <div class="invalid-feedback">Please enter your company registration number.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-contact-person" class="form-label small fw-semibold">Contact Person *</label>
+              <input id="reg-contact-person" name="contactPerson" type="text" class="form-control" required minlength="2" />
+              <div class="invalid-feedback">Please enter the primary contact person.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-business-type" class="form-label small fw-semibold">Business Type *</label>
+              <select id="reg-business-type" name="businessType" class="form-select" required>
+                <option value="">Select business type...</option>
+                <option value="Retailer / Grocer">Retailer / Grocer</option>
+                <option value="Hospitality / HoReCa">Hospitality / HoReCa</option>
+                <option value="Distributor / Wholesaler">Distributor / Wholesaler</option>
+                <option value="Food Manufacturer">Food Manufacturer</option>
+                <option value="Other Commercial">Other Commercial</option>
+              </select>
+              <div class="invalid-feedback">Please select your business type.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-email" class="form-label small fw-semibold">Business Email *</label>
+              <input id="reg-email" name="email" type="email" class="form-control" required />
+              <div class="invalid-feedback">Please enter a valid business email.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-phone" class="form-label small fw-semibold">Phone Number *</label>
+              <input id="reg-phone" name="phone" type="tel" class="form-control" required minlength="7" />
+              <div class="invalid-feedback">Please enter a valid phone number.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-country" class="form-label small fw-semibold">Country *</label>
+              <select id="reg-country" name="country" class="form-select" required>
+                <option value="">Select country...</option>
+                <option value="Switzerland">Switzerland</option>
+                <option value="Germany">Germany</option>
+                <option value="France">France</option>
+                <option value="Italy">Italy</option>
+                <option value="Austria">Austria</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Other International">Other International</option>
+              </select>
+              <div class="invalid-feedback">Please select your country.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-postal" class="form-label small fw-semibold">Postal Code *</label>
+              <input id="reg-postal" name="postalCode" type="text" class="form-control" required minlength="3" />
+              <div class="invalid-feedback">Please enter your postal code.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-city" class="form-label small fw-semibold">City *</label>
+              <input id="reg-city" name="city" type="text" class="form-control" required />
+              <div class="invalid-feedback">Please enter your city.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-address" class="form-label small fw-semibold">Business Address *</label>
+              <input id="reg-address" name="address" type="text" class="form-control" required minlength="4" />
+              <div class="invalid-feedback">Please enter your street address.</div>
+            </div>
+
+            <div class="col-12">
+              <label for="reg-document" class="form-label small fw-semibold">
+                Trade Registration Document (Optional — PDF, JPG, PNG, max 5 MB)
+              </label>
+              <input
+                id="reg-document"
+                name="document"
+                type="file"
+                class="form-control"
+                accept=".pdf,.jpg,.jpeg,.png"
+              />
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-password" class="form-label small fw-semibold">Password *</label>
+              <input
+                id="reg-password"
+                name="password"
+                type="password"
+                class="form-control"
+                required
+                minlength="8"
+                autocomplete="new-password"
+              />
+              <div class="invalid-feedback">Password must be at least 8 characters.</div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="reg-confirm-password" class="form-label small fw-semibold">Confirm Password *</label>
+              <input
+                id="reg-confirm-password"
+                name="passwordConfirmation"
+                type="password"
+                class="form-control"
+                required
+                minlength="8"
+                autocomplete="new-password"
+              />
+              <div class="invalid-feedback">Passwords must match.</div>
+            </div>
+
+            <div class="col-12 pt-2">
+              <div class="form-check">
+                <input id="reg-terms" name="termsAccepted" type="checkbox" class="form-check-input" required />
+                <label class="form-check-label small" for="reg-terms">
+                  I agree to the <a href="/pages/terms.html" target="_blank">Terms &amp; Conditions</a> and
+                  <a href="/pages/privacy-policy.html" target="_blank">Privacy Policy</a>. *
+                </label>
+                <div class="invalid-feedback">You must accept the terms to register.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 d-flex justify-content-end">
+            <button type="submit" id="auth-submit-btn" class="btn btn-ex-primary px-4 py-2">
+              Submit Business Registration
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/auth.js"></script>
+  </body>
+</html>

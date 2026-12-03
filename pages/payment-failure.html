@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Payment Failed — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta
+      name="description"
+      content="Payment could not be completed. Retry checkout or contact Ellsiax Technologies (Pvt) Ltd support."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Payment Failed — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Payment unsuccessful notification and retry actions." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100" data-result-type="failure">
+    <div id="site-header"></div>
+
+    <main class="flex-grow-1 py-5">
+      <div class="container" style="max-width: 760px;">
+        <div class="ex-surface-card p-4 p-lg-5">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <i id="res-result-icon" class="bi bi-exclamation-octagon-fill text-danger fs-2" aria-hidden="true"></i>
+            <div>
+              <p id="res-result-kicker" class="text-danger small fw-semibold mb-0">Payment Declined / Cancelled</p>
+              <h1 id="res-result-title" class="h3 mb-0">Payment Could Not Be Completed</h1>
+            </div>
+          </div>
+
+          <p id="res-result-description" class="text-secondary mb-4">
+            We were unable to confirm payment for reference
+            <strong class="ex-tabular text-dark" id="res-order-ref">—</strong>.
+            No charge has been finalized. You may return to checkout to try another payment method.
+          </p>
+
+          <div id="res-feedback" aria-live="polite"></div>
+          <div id="res-summary-host" class="mb-4"></div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="/pages/checkout.html" class="btn btn-ex-primary">Return to Checkout</a>
+            <a href="/pages/cart.html" class="btn btn-ex-outline">Review Cart</a>
+            <a href="/pages/contact.html" class="btn btn-ex-outline">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/order-result.js"></script>
+  </body>
+</html>

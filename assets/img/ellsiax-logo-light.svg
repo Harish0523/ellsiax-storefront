@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 44" width="250" height="44" role="img" aria-label="Ellsiax Technologies logo">
+  <rect x="2" y="3" width="38" height="38" rx="12" fill="#DEC58F"/>
+  <path d="M12 12h18v4h-13v4h11v4h-11v5h14v4H12V12z" fill="#102B21"/>
+  <text x="51" y="22" font-family="Plus Jakarta Sans, system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" letter-spacing="-0.04em">ELLSIAX</text>
+  <text x="52" y="36" font-family="DM Sans, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#DEC58F" letter-spacing="0.12em">FOOD &amp; GROCERY TRADE</text>
+</svg>

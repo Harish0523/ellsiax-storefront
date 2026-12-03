@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Ellsiax Provisions fallback graphic">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F4F1"/>
+      <stop offset="100%" stop-color="#E5E9E3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  <g transform="translate(168, 102)" fill="none" stroke="#6C7872" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="14" width="52" height="44" rx="6"/>
+    <path d="M6 46l15-14 12 10 10-8 15 14"/>
+    <circle cx="22" cy="30" r="4"/>
+  </g>
+  <text x="200" y="198" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="13" font-weight="500" fill="#4B5751">Ellsiax Provisions</text>
+</svg>

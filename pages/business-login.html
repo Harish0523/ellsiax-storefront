@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="csrf-token" content="" />
+    <title>Business Login — Ellsiax Technologies (Pvt) Ltd</title>
+    <meta
+      name="description"
+      content="Sign in to your Ellsiax Technologies (Pvt) Ltd business customer dashboard to view assigned CHF prices and place orders."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Login — Ellsiax Technologies (Pvt) Ltd" />
+    <meta property="og:description" content="Sign in to your B2B customer portal." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="/assets/vendor/bootstrap-icons.css" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100" data-auth-mode="login">
+    <div id="site-header"></div>
+
+    <main class="flex-grow-1 py-4 py-lg-5 ex-auth-main ex-auth-main-login">
+      <div class="container">
+        <div class="row g-0 ex-auth-shell ex-auth-shell-login ex-surface-card overflow-hidden">
+          <div class="col-12 col-lg-5 order-2 order-lg-1">
+            <aside class="ex-auth-aside ex-auth-aside-login h-100">
+              <img src="/assets/img/logo-placeholder.svg" alt="Ellsiax Technologies" width="220" height="40" class="ex-footer-logo ex-auth-login-logo mb-5" />
+              <p class="ex-kicker ex-kicker-light mb-2">Ellsiax business portal</p>
+              <h2>Trade, made simpler.</h2>
+              <p>Manage assigned CHF prices, place purchase orders, and follow fulfillment from one secure workspace.</p>
+              <div class="ex-auth-points">
+                <span><i class="bi bi-check-circle" aria-hidden="true"></i> Account-specific pricing</span>
+                <span><i class="bi bi-check-circle" aria-hidden="true"></i> PO-referenced ordering</span>
+                <span><i class="bi bi-check-circle" aria-hidden="true"></i> Dedicated Swiss trade support</span>
+              </div>
+            </aside>
+          </div>
+          <div class="col-12 col-lg-7 order-1 order-lg-2">
+            <div class="ex-auth-card ex-auth-card-login">
+              <p class="ex-kicker mb-2">Business customer access</p>
+              <h1 class="h3 mb-2">Welcome back</h1>
+              <p class="small text-secondary mb-4">
+                Sign in to view your dashboard, account pricing, and orders.
+              </p>
+
+              <div id="auth-feedback" aria-live="polite"></div>
+
+              <form id="business-login-form" class="needs-validation" novalidate>
+                <div class="mb-3">
+                  <label for="login-email" class="form-label small fw-semibold">Business Email *</label>
+                  <input id="login-email" name="email" type="email" class="form-control" placeholder="name@company.com" required autocomplete="email" />
+                  <div class="invalid-feedback">Please enter your registered email address.</div>
+                </div>
+
+                <div class="mb-3">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <label for="login-password" class="form-label small fw-semibold mb-1">Password *</label>
+                    <a href="/pages/forgot-password.html" class="small text-decoration-none">Forgot password?</a>
+                  </div>
+                  <input
+                    id="login-password"
+                    name="password"
+                    type="password"
+                    class="form-control"
+                    placeholder="Enter your password"
+                    required
+                    autocomplete="current-password"
+                  />
+                  <div class="invalid-feedback">Please enter your password.</div>
+                </div>
+
+                <button type="submit" id="auth-submit-btn" class="btn btn-ex-primary w-100 py-2 mb-3">
+                  Sign In
+                </button>
+
+                <p class="ex-auth-register-prompt small text-center text-secondary mb-0">
+                  <span>New commercial customer?</span>
+                  <a href="/pages/business-register.html">Register your business</a>
+                </p>
+              </form>
+              <p class="ex-auth-login-note mb-0">
+                <i class="bi bi-shield-lock" aria-hidden="true"></i>
+                Protected sign-in for Ellsiax business customers
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-whatsapp"></div>
+    <div id="site-footer"></div>
+
+    <script src="/assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/assets/js/pages/auth.js"></script>
+  </body>
+</html>

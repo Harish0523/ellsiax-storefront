@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /business/
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+
+Sitemap: /sitemap.php
